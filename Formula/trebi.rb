@@ -1,26 +1,26 @@
 class Trebi < Formula
   desc "LLM task runner"
   homepage "https://github.com/trebi-ai/trebi"
-  version "0.2.246"
+  version "0.2.247"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/trebi-ai/trebi/releases/download/v0.2.246/trebi_0.2.246_darwin_arm64.tar.gz"
-      sha256 "ecc26fca78ef8185f315666273da50a61adaf51bd5dc125b47e99a06996364b5"
+      url "https://github.com/trebi-ai/trebi/releases/download/v0.2.247/trebi_0.2.247_darwin_arm64.tar.gz"
+      sha256 "5ed451d63d6f75de7613a9903fc64b00429ceb93fafc8914b4af5ca3acc1c9e8"
     else
-      url "https://github.com/trebi-ai/trebi/releases/download/v0.2.246/trebi_0.2.246_darwin_amd64.tar.gz"
-      sha256 "854eb7d4db98a72850f9c9b1b99123d76d22f96b7691f14bbe6fcaa2782b46bd"
+      url "https://github.com/trebi-ai/trebi/releases/download/v0.2.247/trebi_0.2.247_darwin_amd64.tar.gz"
+      sha256 "d6864f67972044978b65bcd8520092487313855319f586587f3103f98fb2e50f"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/trebi-ai/trebi/releases/download/v0.2.246/trebi_0.2.246_linux_arm64.tar.gz"
-      sha256 "15851cdfcf9403ae9c60d3eb58dfc1feb7328c35e98734cb0be4e75e6d850fcc"
+      url "https://github.com/trebi-ai/trebi/releases/download/v0.2.247/trebi_0.2.247_linux_arm64.tar.gz"
+      sha256 "46d4209f3cc78c88d7f1beaac5c3ec619faed8fdbd3d4dde45b02e1b15a810e8"
     else
-      url "https://github.com/trebi-ai/trebi/releases/download/v0.2.246/trebi_0.2.246_linux_amd64.tar.gz"
-      sha256 "e064f8cb93d845564972acc9579d472bf27235583de8b66594ccf27e6ce4a16d"
+      url "https://github.com/trebi-ai/trebi/releases/download/v0.2.247/trebi_0.2.247_linux_amd64.tar.gz"
+      sha256 "cf82043a95e26572e46f899488326bbd7e72f33f4bd624df863e02b7955eef74"
     end
   end
 
