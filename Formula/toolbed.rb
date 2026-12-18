@@ -1,28 +1,28 @@
 class Toolbed < Formula
   desc "Ledger of the tools that the agents of a machine use"
   homepage "https://github.com/trebi-ai/agent-toolbed"
-  version "0.12.0"
+  version "0.13.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/trebi-ai/agent-toolbed/releases/download/v0.12.0/toolbed_0.12.0_darwin_arm64.tar.gz"
-      sha256 "0dfe11ee27833563cec8e9d9ccf9fa77d8e2df7111f956068f4391b60ebb7979"
+      url "https://github.com/trebi-ai/agent-toolbed/releases/download/v0.13.0/toolbed_0.13.0_darwin_arm64.tar.gz"
+      sha256 "a59125a290393de1ba063722657b2f80e16c6b30a7e63fc99a09daef09f97b24"
     end
     on_intel do
-      url "https://github.com/trebi-ai/agent-toolbed/releases/download/v0.12.0/toolbed_0.12.0_darwin_amd64.tar.gz"
-      sha256 "adbd1823195d36c788850cb9b979b5679e54223297c3a8354c5358ce4700eb85"
+      url "https://github.com/trebi-ai/agent-toolbed/releases/download/v0.13.0/toolbed_0.13.0_darwin_amd64.tar.gz"
+      sha256 "bc72d533aeeeaa90eca02f40e21890bdc82fe6a733d92c69f13d1236b5b9749a"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/trebi-ai/agent-toolbed/releases/download/v0.12.0/toolbed_0.12.0_linux_arm64.tar.gz"
-      sha256 "b9f38de5eab29dcecd860eb76d1ebd17f126db8259360c92b539adc3a7e103dc"
+      url "https://github.com/trebi-ai/agent-toolbed/releases/download/v0.13.0/toolbed_0.13.0_linux_arm64.tar.gz"
+      sha256 "56abd47c72229101aeb656fa5a5d46a90a2716ec28f05e1efa96b310a6478167"
     end
     on_intel do
-      url "https://github.com/trebi-ai/agent-toolbed/releases/download/v0.12.0/toolbed_0.12.0_linux_amd64.tar.gz"
-      sha256 "9c3e2d3780ee3e4859de7e3e7709e6298fdd2b8f1d7893107280b04a557c9e5f"
+      url "https://github.com/trebi-ai/agent-toolbed/releases/download/v0.13.0/toolbed_0.13.0_linux_amd64.tar.gz"
+      sha256 "3242db1f19faa884ba264cec5ee08a101830cbd20546926d84e77b2aa8e894e8"
     end
   end
 
